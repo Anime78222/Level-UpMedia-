@@ -54,18 +54,21 @@
       color: #fff;
     }
 
-    .hero {
-      min-height: min(680px, calc(100vh - 74px));
-      display: flex;
-      align-items: center;
-      color: #fff;
-      background-color: #211b2a;
-      background-image:
-        linear-gradient(90deg, rgba(15, 17, 29, 0.88) 0%, rgba(15, 17, 29, 0.66) 48%, rgba(15, 17, 29, 0.15) 100%),
-        url("images3/image.png");
-      background-size: cover;
-      background-position: center 43%;
-    }
+  .hero {
+  min-height: min(68vh, calc(100vh - 74px)); /* Fixed 68px -> 68vh so the full image shows */
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background-color: #211b2a;
+  background-image:
+    linear-gradient(90deg, rgba(15, 17, 29, 0.3) 0%, rgba(15, 17, 29, 0.12) 50%, rgba(15, 17, 29, 0) 100%),
+    url("images3/image.png");
+  background-size: cover;
+  background-position: center 43%;
+  background-repeat: no-repeat;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
 
     .hero-content {
       width: min(100% - 2.5rem, 1100px);
