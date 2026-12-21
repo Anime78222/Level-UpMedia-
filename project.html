@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the practical training, partnerships, and media literacy work of Level-Up Media Collective.">
+  <title>What We Do | Level-Up Media Collective</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+  <style>
+    :root {
+      --orange: #ec8b36;
+      --orange-dark: #c65e16;
+      --ink: #172033;
+      --muted: #596579;
+      --page: #f7f8fb;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--page);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    .site-nav { background: var(--orange); }
+    .site-nav .navbar-brand { font-weight: 750; }
+    .site-nav .nav-link { color: rgba(255,255,255,.9); font-weight: 600; }
+    .site-nav .nav-link:hover, .site-nav .nav-link:focus, .site-nav .nav-link.active { color: #fff; }
+    .page-hero {
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      color: #fff;
+      background:
+        linear-gradient(90deg, rgba(15,17,29,.88), rgba(15,17,29,.5)),
+        url("images3/image.png") center 43% / cover,
+        #211b2a;
+    }
+    .hero-content, .content-section { width: min(100% - 2.5rem, 1100px); margin: 0 auto; }
+    .hero-content { padding: 5rem 0; }
+    .hero-copy { max-width: 700px; }
+    .eyebrow, .section-label {
+      margin: 0 0 .55rem;
+      color: #ffd2a8;
+      font-size: .82rem;
+      font-weight: 750;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .page-hero h1 {
+      max-width: 15ch;
+      margin: 0 0 .8rem;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -.04em;
+    }
+    .page-hero p { max-width: 58ch; margin: 0; color: rgba(255,255,255,.9); font-size: 1.15rem; }
+    .content-section { padding: 4rem 0; }
+    .section-heading { max-width: 700px; margin-bottom: 1.5rem; }
+    .section-heading .section-label { color: var(--orange-dark); }
+    .section-heading h2 { margin: 0 0 .7rem; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; letter-spacing: -.03em; }
+    .section-heading p { margin: 0; color: var(--muted); }
+    .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .service-card {
+      height: 100%;
+      padding: 1.5rem;
+      border: 1px solid #e5e9f0;
+      border-radius: 1.15rem;
+      background: #fff;
+      box-shadow: 0 12px 32px rgba(23,32,51,.05);
+    }
+    .service-icon { font-size: 1.8rem; }
+    .service-card h3 { margin: .7rem 0 .55rem; font-size: 1.2rem; font-weight: 750; }
+    .service-card p { color: var(--muted); }
+    .service-card p:last-child { margin-bottom: 0; }
+    .example-label { margin-bottom: .35rem; color: var(--orange-dark); font-size: .8rem; font-weight: 750; text-transform: uppercase; }
+    .pathway {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: .75rem;
+      margin-top: 1.5rem;
+    }
+    .pathway-step { padding: 1.2rem; border-radius: 1rem; background: #f0f2f7; }
+    .pathway-step strong { display: block; margin-bottom: .3rem; }
+    .pathway-step p { margin: 0; color: var(--muted); }
+    .cta-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 2rem;
+      padding: 1.5rem;
+      border-radius: 1.15rem;
+      background: #211b2a;
+      color: #fff;
+    }
+    .cta-panel h2 { margin: 0 0 .25rem; font-size: 1.35rem; font-weight: 750; }
+    .cta-panel p { margin: 0; color: rgba(255,255,255,.8); }
+    .btn-orange { flex-shrink: 0; border-color: var(--orange); background: var(--orange); color: #fff; font-weight: 700; }
+    .btn-orange:hover, .btn-orange:focus { border-color: var(--orange-dark); background: var(--orange-dark); color: #fff; }
+    .site-footer a:hover { color: #ffd2a8 !important; }
+    @media (max-width: 767.98px) {
+      .service-grid, .pathway { grid-template-columns: 1fr; }
+      .cta-panel { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="./index.html">
+        <img src="Frequency%20logo.png" alt="" width="45" height="45" class="me-3 rounded-circle">
+        Level-Up Media Collective
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar"
+        aria-controls="myNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="myNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="./project.html">What We Do</a></li>
+          <li class="nav-item"><a class="nav-link" href="./project2.html">Our Impact</a></li>
+          <li class="nav-item"><a class="nav-link" href="./project3.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="hero-content">
+      <div class="hero-copy">
+        <p class="eyebrow">From the classroom to the studio</p>
+        <h1>Learning media by doing media</h1>
+        <p>We create ways for students, educators, media teams, and communities to learn from one another and put good ideas into practice.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="content-section">
+    <section aria-labelledby="programs-title">
+      <div class="section-heading">
+        <p class="section-label">How we work</p>
+        <h2 id="programs-title">Practical support for a changing media world</h2>
+        <p>Our work connects people who are learning media with people who use it every day. Activities can be shaped with schools and partners around their needs.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-icon" aria-hidden="true">🎓</span>
+          <h3>Training &amp; education</h3>
+          <p>Support students and early-career creators with practical workshops, mentorship, communication skills, and opportunities to learn how a media team works.</p>
+          <p class="example-label">A practical starting point</p>
+          <p>A campus session could bring students and media practitioners together to explore storytelling, production, or career readiness.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon" aria-hidden="true">🎙️</span>
+          <h3>Media &amp; industry collaboration</h3>
+          <p>Bring educators, studios, broadcasters, and digital media teams into conversation so learning stays connected to real industry practice.</p>
+          <p class="example-label">A practical starting point</p>
+          <p>A studio partnership could include a career conversation, a production visit, or advice on skills useful to emerging media professionals.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon" aria-hidden="true">🛡️</span>
+          <h3>Media literacy &amp; community stories</h3>
+          <p>Help audiences ask thoughtful questions about what they see and share, while creating stories that reflect issues important to their communities.</p>
+          <p class="example-label">A practical starting point</p>
+          <p>A community workshop could practise checking sources, dates, and claims before sharing a viral post or headline.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-5" aria-labelledby="pathway-title">
+      <div class="section-heading">
+        <p class="section-label">A shared process</p>
+        <h2 id="pathway-title">Start with a need. Learn together. Put it into practice.</h2>
+      </div>
+      <div class="pathway">
+        <div class="pathway-step"><strong>01 · Listen</strong><p>Understand the goals of students, educators, media teams, or community partners.</p></div>
+        <div class="pathway-step"><strong>02 · Connect</strong><p>Bring the right people and practical knowledge into the conversation.</p></div>
+        <div class="pathway-step"><strong>03 · Learn by doing</strong><p>Shape a useful activity, then reflect on what participants learned and what could improve.</p></div>
+      </div>
+    </section>
+
+    <aside class="cta-panel">
+      <div>
+        <h2>Have an idea for a collaboration?</h2>
+        <p>Tell us what you are working on and who you hope to reach.</p>
+      </div>
+      <a class="btn btn-orange" href="./project3.html">Let’s talk</a>
+    </aside>
+  </main>
+
+  <footer class="site-footer bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-4"><h2 class="h5">Level-Up Media Collective</h2><p>Connecting media learning with practical experience and community needs.</p></div>
+        <div class="col-md-3 mb-4"><h2 class="h5">Quick Links</h2><ul class="list-unstyled">
+          <li class="mb-2"><a href="./index.html" class="text-white text-decoration-none">Home</a></li>
+          <li class="mb-2"><a href="./project.html" class="text-white text-decoration-none">What We Do</a></li>
+          <li class="mb-2"><a href="./project2.html" class="text-white text-decoration-none">Our Impact</a></li>
+          <li class="mb-2"><a href="./project3.html" class="text-white text-decoration-none">Contact Us</a></li>
+        </ul></div>
+        <div class="col-md-3 mb-4"><h2 class="h5">Contact Us</h2><p>Phone: +256 701 011 219</p><p>Email: <a class="text-white" href="mailto:levelupmediaug@gmail.com">levelupmediaug@gmail.com</a></p></div>
+        <div class="col-md-3 mb-4"><h2 class="h5">Our Location</h2><p>Kampala, Uganda</p><p>We are always happy to hear from you.</p></div>
+      </div>
+      <hr class="border-light">
+      <p class="mb-0 text-center">&copy; 2026 Level-Up Media Collective. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
